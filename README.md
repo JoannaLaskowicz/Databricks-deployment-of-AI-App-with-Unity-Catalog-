@@ -15,6 +15,8 @@ Azure Databricks deployment of  an AI Agent App in Streamlit leveraging Unity Ca
 <img width="943" height="530" alt="image" src="https://github.com/user-attachments/assets/261adb9c-d78f-4e8c-81bf-2d0f7cfccb54" />
 <img width="943" height="530" alt="image" src="https://github.com/user-attachments/assets/ec3aa46e-65d2-4c23-b6cc-bef1169fdcd7" />
 <img width="943" height="530" alt="image" src="https://github.com/user-attachments/assets/2ee795c6-fcfe-47ac-b9a4-9c1d4ab0cc38" />
+<img width="943" height="530" alt="image" src="https://github.com/user-attachments/assets/000b8728-76ca-4b2e-85a6-49dc02c5d4d6" />
+
 
 
 
